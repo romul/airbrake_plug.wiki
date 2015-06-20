@@ -1,1 +1,1 @@
-Welcome to the airbrake_plug wiki!
+[Integration Airbrake plug with Phoenix](https://github.com/romul/airbrake_plug/wiki/Integration-Airbrake-plug-with-Phoenix)
