@@ -1,4 +1,4 @@
-1. Create file `lib/you_project_name/airbrake.ex` with the following content:
+1) Create file `lib/you_project_name/airbrake.ex` with the following content:
 
 ```elixir
 defmodule YourProjectName.Airbrake do
@@ -9,7 +9,7 @@ defmodule YourProjectName.Airbrake do
 end
 ```
 
-2. Change `lib/you_project_name.ex` file like:
+2) Change `lib/you_project_name.ex` file like:
 
 ```elixir
     children = [
