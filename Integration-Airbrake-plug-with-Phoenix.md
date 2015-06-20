@@ -1,4 +1,5 @@
-1) Create file `lib/you_project_name/airbrake.ex` with the following content:
+1) Follow https://github.com/romul/airbrake_plug#installationusage
+2) Create file `lib/you_project_name/airbrake.ex` with the following content:
 
 ```elixir
 defmodule YourProjectName.Airbrake do
@@ -9,7 +10,7 @@ defmodule YourProjectName.Airbrake do
 end
 ```
 
-2) Change `lib/you_project_name.ex` file like:
+3) Change `lib/you_project_name.ex` file like:
 
 ```elixir
     children = [
