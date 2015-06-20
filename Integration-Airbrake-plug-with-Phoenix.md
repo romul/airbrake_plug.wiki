@@ -1,4 +1,5 @@
 1) Follow https://github.com/romul/airbrake_plug#installationusage
+
 2) Create file `lib/you_project_name/airbrake.ex` with the following content:
 
 ```elixir
